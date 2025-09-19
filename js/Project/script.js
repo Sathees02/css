@@ -1,0 +1,8 @@
+ function contents(){
+   var content = document.getElementById("para");
+      if (content.style.display === "block") {
+        content.style.display = "none";
+      } else {
+        content.style.display = "block";
+      }
+};
